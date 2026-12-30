@@ -18,4 +18,5 @@ To create a 3D model of the given component using Sketch, Pad and Pocket operati
 ## **Result**
 
 Thus, the given 3D component was successfully created using CATIA 3DEXPERIENCE.
-![Uploading image.png…]()
+<img width="1600" height="999" alt="bcd58c4b-a7da-4d5f-8959-866396212a5c" src="https://github.com/user-attachments/assets/71ad21be-2ec4-4455-ac42-b0b999632a07" />
+
